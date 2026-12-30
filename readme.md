@@ -2,7 +2,7 @@
 
 Generates test data for [tdog CLI](https://github.com/tabledog/tdog-cli) Rust tests.
 
-- [table.dog](https://table.dog)
+- [tabledog.madebyenzo.com](https://tabledog.madebyenzo.com)
 - [Sponsor development](https://github.com/sponsors/emadda)
 
 ## Writing test data to a Stripe account
